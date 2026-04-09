@@ -12,7 +12,7 @@ python main.py --symbol INFY --exchange BSE --from 2025-03-01 --to 2025-03-31 \
 
 # 5-minute candles for NIFTY 50 index
 python main.py --symbol "NIFTY 50" --from 2025-03-24 --to 2025-03-31 \
-               --interval 5minute --output nifty_5min.csv
+            --interval 5minute --output nifty_5min.csv
 """
 
 import argparse
